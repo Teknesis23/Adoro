@@ -1,0 +1,37 @@
+{
+  "collection": "campaign_images",
+  "description": "Example documents for the campaign_images collection in Firebase Firestore",
+  "documents": [
+    {
+      "id": "auto-generated-or-custom-id-1",
+      "fields": {
+        "imageUrl": "https://example.com/images/campaign1.jpg"
+      }
+    },
+    {
+      "id": "auto-generated-or-custom-id-2",
+      "fields": {
+        "imageUrl": "https://example.com/images/campaign2.jpg"
+      }
+    },
+    {
+      "id": "auto-generated-or-custom-id-3",
+      "fields": {
+        "imageUrl": "https://example.com/images/campaign3.jpg"
+      }
+    },
+    {
+      "id": "auto-generated-or-custom-id-4",
+      "fields": {
+        "imageUrl": "https://storage.googleapis.com/your-bucket/image4.jpg"
+      }
+    }
+  ],
+  "notes": [
+    "Each document must have an 'imageUrl' field containing a valid image URL",
+    "Images should be publicly accessible or have proper Firebase Storage security rules",
+    "Recommended image formats: JPG, PNG, WEBP",
+    "Images will be displayed at 75x75 pixels, so optimize accordingly",
+    "You can add additional fields to documents (e.g., title, description) but they won't be used by the widget"
+  ]
+}
